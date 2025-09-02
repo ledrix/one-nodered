@@ -1,0 +1,492 @@
+[
+    {
+        "id": "c9e5ace3357a1487",
+        "type": "tab",
+        "label": "Home",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d4fd1e61ae20d2b1",
+        "type": "tab",
+        "label": "rpi-options",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c1477786150024e1",
+        "type": "ui-base",
+        "name": "Panel",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": true
+    },
+    {
+        "id": "ca56d5752f8e8757",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "0e67312ebe546daf",
+        "type": "ui-page",
+        "name": "Dashboard",
+        "ui": "c1477786150024e1",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "ca56d5752f8e8757",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "914af8b29f043da0",
+        "type": "ui-group",
+        "name": "Panel",
+        "page": "0e67312ebe546daf",
+        "width": "2",
+        "height": "4",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "fcb1d6aad7cecef8",
+        "type": "ui-page",
+        "name": "Raspberry Pi Zero W",
+        "ui": "c1477786150024e1",
+        "path": "/rpi-options",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "ca56d5752f8e8757",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "aeff52058aa1e017",
+        "type": "ui-group",
+        "name": "rpi-options",
+        "page": "fcb1d6aad7cecef8",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "64a0c7866af2d556",
+        "type": "rpi-gpio out",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "pin": "26",
+        "set": false,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 700,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "3bd441c8fb435d91",
+        "type": "rpi-gpio out",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "pin": "20",
+        "set": false,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 700,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "39c6ae92b04b50d9",
+        "type": "rpi-gpio out",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "pin": "21",
+        "set": false,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 700,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "36e3d3f01497faf2",
+        "type": "ui-switch",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "label": "Four",
+        "group": "914af8b29f043da0",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 247,
+        "y": 220,
+        "wires": [
+            [
+                "abcf0494eadcf61c"
+            ]
+        ]
+    },
+    {
+        "id": "a3215d8e2a4f9aef",
+        "type": "ui-switch",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "label": "One",
+        "group": "914af8b29f043da0",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 250,
+        "y": 40,
+        "wires": [
+            [
+                "fa1df6460a885524"
+            ]
+        ]
+    },
+    {
+        "id": "646dec4119089fe3",
+        "type": "ui-switch",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "label": "Two",
+        "group": "914af8b29f043da0",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 250,
+        "y": 100,
+        "wires": [
+            [
+                "18d29957cbd1deb0"
+            ]
+        ]
+    },
+    {
+        "id": "05b3455753b67760",
+        "type": "ui-switch",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "label": "Three",
+        "group": "914af8b29f043da0",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 250,
+        "y": 160,
+        "wires": [
+            [
+                "3d26401f9d82e417"
+            ]
+        ]
+    },
+    {
+        "id": "6d584b2a8eb484ea",
+        "type": "rpi-gpio out",
+        "z": "c9e5ace3357a1487",
+        "name": "",
+        "pin": "19",
+        "set": "",
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 700,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "fa1df6460a885524",
+        "type": "function",
+        "z": "c9e5ace3357a1487",
+        "name": "invert",
+        "func": "msg.payload = !msg.payload\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 40,
+        "wires": [
+            [
+                "6d584b2a8eb484ea"
+            ]
+        ]
+    },
+    {
+        "id": "18d29957cbd1deb0",
+        "type": "function",
+        "z": "c9e5ace3357a1487",
+        "name": "invert",
+        "func": "msg.payload = !msg.payload\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 100,
+        "wires": [
+            [
+                "64a0c7866af2d556"
+            ]
+        ]
+    },
+    {
+        "id": "3d26401f9d82e417",
+        "type": "function",
+        "z": "c9e5ace3357a1487",
+        "name": "invert",
+        "func": "msg.payload = !msg.payload\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 160,
+        "wires": [
+            [
+                "3bd441c8fb435d91"
+            ]
+        ]
+    },
+    {
+        "id": "abcf0494eadcf61c",
+        "type": "function",
+        "z": "c9e5ace3357a1487",
+        "name": "invert",
+        "func": "msg.payload = !msg.payload\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 220,
+        "wires": [
+            [
+                "39c6ae92b04b50d9"
+            ]
+        ]
+    },
+    {
+        "id": "11d8280d6df820ec",
+        "type": "exec",
+        "z": "d4fd1e61ae20d2b1",
+        "command": "sudo reboot",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "",
+        "x": 570,
+        "y": 40,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "eca53e1beb7a2266",
+        "type": "ui-button",
+        "z": "d4fd1e61ae20d2b1",
+        "group": "aeff52058aa1e017",
+        "name": "rpi-reboot",
+        "label": "Reboot",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 280,
+        "y": 40,
+        "wires": [
+            [
+                "11d8280d6df820ec"
+            ]
+        ]
+    }
+]
